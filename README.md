@@ -9,14 +9,7 @@
 * 🔐 Tenho interesse em desenvolvimento de **APIs, autenticação e JWT**
 * 🚀 Buscando evoluir constantemente através de projetos práticos
 
-<div align="center">
-  <a href="https://github.com/NalBoton">
-    <img height="160em" src="https://github-readme-stats.vercel.app/api?username=NalBoton&show_icons=true&theme=radical&include_all_commits=true&count_private=true"/>
-    <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NalBoton&layout=compact&langs_count=7&theme=radical"/>
-  </a>
-</div>
 
-<div style="display: inline_block"><br>
 
   <div><h3>Front-End</h3></div>
 
